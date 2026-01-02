@@ -1,9 +1,12 @@
 <h1 align="center">Hi 👋, I'm Md. Ripon Mia</h1>
 
-Software Engineer with 5+ years of experience delivering scalable ERP, SCM, e-commerce, and government portals using Laravel, Node.js,
-React.js, and TypeScript. Skilled in backend architecture, frontend development, and DevOps practices, with proven ability to reduce system
-load times, optimize database performance, and lead cross-functional teams. Delivered enterprise-grade applications for organizations like
-BracNet, Teletalk, Lafarge Holcim, and Sanofi.
+Software Engineer with 5+ years of experience delivering scalable ERP, SCM, e-commerce, and high-traffic ticketing platforms
+using Laravel, Node.js (NestJS), React.js, Next.js, and TypeScript. Expert in legacy system modernization, currently specializing
+in reverse-engineering and migrating complex PHP/Zend and Java-based architectures into modern microservices for bdtickets
+(Reddot Digital Limited). Proven track record of optimizing system performance and leading cross-functional teams for high-profile
+clients including BracNet, Teletalk, Lafarge Holcim, and Sanofi. Skilled in backend architecture, API orchestration, and DevOps
+practices, with a focus on building resilient, enterprise-grade applications.
+
 
 ![](https://komarev.com/ghpvc/?username=riponahmed2201&label=PROFILE+VIEWS&style=for-the-badge&color=blue)
 
