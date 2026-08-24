@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Md. Ripon Mia</h1>
 
-Software Engineer with 5+ years of experience delivering scalable ERP, SCM, e-commerce, and high-traffic ticketing platforms
+Software Engineer with 6+ years of experience delivering scalable ERP, SCM, e-commerce, and high-traffic ticketing platforms
 using Laravel, Node.js (NestJS), React.js, Next.js, and TypeScript. Expert in legacy system modernization, currently specializing
 in reverse-engineering and migrating complex PHP/Zend and Java-based architectures into modern microservices for bdtickets
 (Reddot Digital Limited). Proven track record of optimizing system performance and leading cross-functional teams for high-profile
