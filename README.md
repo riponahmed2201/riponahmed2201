@@ -1,37 +1,44 @@
-<h1 align="center">Hi 👋, I'm Md. Ripon Mia</h1>
-<h3 align="center">Senior Software Engineer (Team Lead) · Backend & Full-Stack · Dhaka, Bangladesh</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/md-ripon-mia1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=riponahmed2201&label=Profile+views&style=for-the-badge&color=0e75b6" />
-</p>
+# Md. Ripon Mia
 
----
+**Senior Software Engineer · Team Lead · Backend Systems**
 
-### 🧑‍💻 About me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=58A6FF&center=true&vCenter=true&width=720&lines=I+build+backend+systems+that+move+money+and+stock+correctly.;NestJS+%C2%B7+Laravel+%C2%B7+PostgreSQL+%C2%B7+Payments+%C2%B7+AI-assisted+engineering" alt="Typing intro" />
 
-I build and run production backend systems with **NestJS/TypeScript** and **Laravel/PHP**, and also build APIs with **Python/FastAPI**. Over 6+ years I have worked on ticketing, POS, ERP, HRM and e-commerce platforms.
+<a href="https://linkedin.com/in/md-ripon-mia1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Dhaka,_Bangladesh-30363D?style=flat-square&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Currently-Divergent_Technologies-238636?style=flat-square" />
 
-- 🏢 **Senior Software Engineer (Team Lead)** at **Divergent Technologies Limited**, leading an engineering team across 9 products
-- 💳 I like the hard parts of payments: **bKash, SSLCommerz and telecom operator billing**, idempotency keys, reconciliation and row-level locking
-- 🔁 I modernize legacy systems: reverse-engineering undocumented PHP/Zend and Java code into NestJS and Laravel services
-- 🤖 I work with AI coding agents (**Claude Code, Cursor**) on production code, using project context files, guard hooks, CI gates and human review
-- 🌱 Currently learning: **LangChain.js, Vercel AI SDK and RAG (pgvector)**
+</div>
 
----
+<br/>
 
-### 💼 Experience
-
-| Period | Role | Highlights |
-|---|---|---|
-| **Jun 2026 – Present** | Senior Software Engineer (Team Lead) · **Divergent Technologies** | Restaurant and retail POS, Bangladesh Computer Council customer portal (Admin, Agent, Vendor and Customer panels), Kabbik audiobook and voice academy, HR Connect |
-| **Oct 2025 – Apr 2026** | Software Engineer · **Reddot Digital** | Migrated the **BDTickets** ticketing platform from PHP/Zend and Java to NestJS and Laravel |
-| **Dec 2021 – Oct 2025** | Software Engineer · **Solution Spin** | **BRACNet ERP**, **Teletalk Alljobs** national job portal, **LafargeHolcim** transport ERP; APIs serving 400k+ users |
-| **Oct 2019 – Nov 2021** | Software Engineer · **Entertech** | **Ministry of Power** HRMS, **Action Against Hunger** provident fund system, B2B e-commerce |
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h2>6+</h2><sub>years in production engineering</sub></td>
+    <td align="center" width="25%"><h2>20+</h2><sub>production systems delivered</sub></td>
+    <td align="center" width="25%"><h2>400k+</h2><sub>users served by APIs I built</sub></td>
+    <td align="center" width="25%"><h2>9</h2><sub>products led at Divergent</sub></td>
+  </tr>
+</table>
 
 ---
 
-### 🏗️ What I build
+### Now
+
+I lead an engineering team at **Divergent Technologies**, owning architecture, review standards and delivery across POS, payment, government and content platforms. Before this, I migrated the **BDTickets** platform off legacy PHP/Zend and Java, and built ERP, logistics and job-portal systems for **BRACNet, LafargeHolcim and Teletalk**.
+
+### How I engineer
+
+- **Correctness before speed where money moves.** Idempotency keys, reconciliation and row-level locks, so a retried payment or a double click never charges twice or sells stock that isn't there.
+- **Migrate without breaking anyone.** Read the legacy code until the business rules are clear, keep data and clients backward-compatible, then move one piece at a time.
+- **Review is a standard, not a mood.** Clear rules for changes that touch payments, access control and data integrity, enforced in CI.
+- **AI agents with guardrails.** I direct Claude Code and Cursor on production work, with project context files, guard hooks, CI gates and human review before anything merges.
+
+---
+
+### Selected work
 
 <table>
   <tr>
@@ -56,17 +63,6 @@ I build and run production backend systems with **NestJS/TypeScript** and **Lara
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>🏭 ERP, SCM & HRM</b><br/>
-      <sub>Laravel · NestJS · PostgreSQL · MySQL</sub>
-      <ul>
-        <li><b>BRACNet ERP</b>: CRM, SCM, HRM, finance, inventory and billing</li>
-        <li><b>LafargeHolcim Transport ERP</b>: fleet, vendor and logistics</li>
-        <li><b>HR Connect</b>: attendance, leave, payroll and documents</li>
-        <li><b>Ministry of Power HRMS</b> and <b>Action Against Hunger PFMS</b></li>
-        <li><b>Sanofi</b> calibration and inventory</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
       <b>🏛️ Government & Multi-Role Portals</b><br/>
       <sub>NestJS · Next.js · Flutter · Bull</sub>
       <ul>
@@ -75,13 +71,23 @@ I build and run production backend systems with **NestJS/TypeScript** and **Lara
         <li><b>Facility Management System</b>: web admin and Flutter app</li>
       </ul>
     </td>
+    <td width="50%" valign="top">
+      <b>🏭 ERP, SCM & HRM</b><br/>
+      <sub>Laravel · NestJS · PostgreSQL · MySQL</sub>
+      <ul>
+        <li><b>BRACNet ERP</b>: CRM, SCM, HRM, finance, inventory and billing</li>
+        <li><b>LafargeHolcim Transport ERP</b>: fleet, vendor and logistics</li>
+        <li><b>HR Connect</b>: attendance, leave, payroll and documents</li>
+        <li><b>Ministry of Power HRMS</b>, <b>Action Against Hunger PFMS</b>, <b>Sanofi</b> calibration</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b>🔁 Legacy Modernization</b><br/>
       <sub>Reverse engineering · Microservices</sub>
       <ul>
-        <li><b>BDTickets</b>: migrated a ticketing platform (inventory, booking engine, agent and counter panel, call center) from PHP/Zend and Java to NestJS and Laravel</li>
+        <li><b>BDTickets</b>: moved a ticketing platform (inventory, booking engine, agent and counter panel, call center) from PHP/Zend and Java to NestJS and Laravel</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -89,7 +95,6 @@ I build and run production backend systems with **NestJS/TypeScript** and **Lara
       <sub>Next.js · Laravel · Inertia.js</sub>
       <ul>
         <li><b>Bhoot.com.bd</b>: high-traffic content platform</li>
-        <li><b>Kabbik Audiobook Web</b>: storefront and checkout</li>
         <li><b>INTAKE97</b>: alumni platform with member portal and event ticketing</li>
         <li><b>Nestify BD</b>, <b>DGarma</b>, <b>Bazar365</b> and <b>Refine Diamond</b> marketplaces</li>
       </ul>
@@ -97,67 +102,37 @@ I build and run production backend systems with **NestJS/TypeScript** and **Lara
   </tr>
 </table>
 
----
-
-### 🛠️ Tech stack
-
-**Backend**
-
-<p>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</p>
-
-**Data & queues**
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-</p>
-
-**DevOps & AI tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-</p>
+<sub>Most of this work lives in private client repositories.</sub>
 
 ---
 
-### 📊 GitHub stats
+### Experience
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=riponahmed2201&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=riponahmed2201&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riponahmed2201&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-</p>
+| | Role | Company |
+|---|---|---|
+| **2026 – now** | Senior Software Engineer (Team Lead) | Divergent Technologies |
+| **2025 – 2026** | Software Engineer | Reddot Digital (BDTickets) |
+| **2021 – 2025** | Software Engineer | Solution Spin |
+| **2019 – 2021** | Software Engineer | Entertech |
 
 ---
 
+### Toolbox
+
 <p align="center">
-  💬 Open to conversations about backend architecture, payments and AI-assisted engineering. Reach me on <a href="https://linkedin.com/in/md-ripon-mia1">LinkedIn</a>.
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,ts,laravel,php,py,fastapi,express,nextjs,react&perline=10" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,githubactions,nginx,linux,tailwind,git&perline=10" />
 </p>
+
+<p align="center"><sub>AI tools: Claude Code · Cursor &nbsp;|&nbsp; Currently learning: LangChain.js, Vercel AI SDK, RAG (pgvector)</sub></p>
+
+---
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=riponahmed2201&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riponahmed2201&layout=compact&langs_count=6&theme=github_dark&hide_border=true" />
+
+  <br/><br/>
+
+  <sub>Happy to talk about backend architecture, payments and AI-assisted engineering. Reach me on <a href="https://linkedin.com/in/md-ripon-mia1">LinkedIn</a>.</sub>
+</div>
