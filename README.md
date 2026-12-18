@@ -12,12 +12,49 @@
 
 I build and run production backend systems with **NestJS/TypeScript** and **Laravel/PHP**, and also build APIs with **Python/FastAPI**. Over 6+ years I have worked on ticketing, POS, ERP, HRM and e-commerce platforms.
 
-- 🏢 **Senior Software Engineer (Team Lead)** at **Divergent Technologies Limited**, leading an engineering team
-- 🧾 Recent work: restaurant and retail POS, a multi-role customer portal for Bangladesh Computer Council, and audiobook and online-course platforms
+- 🏢 **Senior Software Engineer (Team Lead)** at **Divergent Technologies Limited**, leading an engineering team across 9 products
 - 💳 I like the hard parts of payments: **bKash, SSLCommerz and telecom operator billing**, idempotency keys, reconciliation and row-level locking
-- 🔁 Earlier: migrated the **BDTickets** platform from legacy PHP/Zend and Java to NestJS and Laravel
+- 🔁 I modernize legacy systems: reverse-engineering undocumented PHP/Zend and Java code into NestJS and Laravel services
 - 🤖 I work with AI coding agents (**Claude Code, Cursor**) on production code, using project context files, guard hooks, CI gates and human review
 - 🌱 Currently learning: **LangChain.js, Vercel AI SDK and RAG (pgvector)**
+
+---
+
+### 💼 Experience
+
+| Period | Role | Highlights |
+|---|---|---|
+| **Jun 2026 – Present** | Senior Software Engineer (Team Lead) · **Divergent Technologies** | Restaurant and retail POS, Bangladesh Computer Council customer portal (Admin, Agent, Vendor and Customer panels), Kabbik audiobook and voice academy, HR Connect |
+| **Oct 2025 – Apr 2026** | Software Engineer · **Reddot Digital** | Migrated the **BDTickets** ticketing platform from PHP/Zend and Java to NestJS and Laravel |
+| **Dec 2021 – Oct 2025** | Software Engineer · **Solution Spin** | **BRACNet ERP**, **Teletalk Alljobs** national job portal, **LafargeHolcim** transport ERP; APIs serving 400k+ users |
+| **Oct 2019 – Nov 2021** | Software Engineer · **Entertech** | **Ministry of Power** HRMS, **Action Against Hunger** provident fund system, B2B e-commerce |
+
+---
+
+### 🏗️ What I build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🧾 POS, ERP & HRM</b><br/>
+      Multi-branch POS with FIFO inventory, procurement, accounting, kitchen display and Bangladesh VAT (Mushak 6.3). ERP, SCM and HR/payroll systems for enterprise and government clients.
+    </td>
+    <td width="50%" valign="top">
+      <b>💳 Payments & billing</b><br/>
+      bKash, SSLCommerz and telecom operator billing with OTP. Idempotency keys, reconciliation and row-level locking so money and stock stay correct.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🏛️ Multi-role portals</b><br/>
+      Admin, agent, vendor and customer panels with role-based access, SLA-based ticketing, subscriptions, invoicing and network monitoring (Zabbix).
+    </td>
+    <td width="50%" valign="top">
+      <b>🔁 Legacy modernization</b><br/>
+      Reverse-engineering undocumented systems and moving them to modular NestJS and Laravel services, without breaking data or existing clients.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -88,4 +125,13 @@ Most of my professional work is in private company repositories.
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=riponahmed2201&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="48%" src="https://streak-stats.demolab.com/?user=riponahmed2201&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riponahmed2201&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  💬 Open to conversations about backend architecture, payments and AI-assisted engineering. Reach me on <a href="https://linkedin.com/in/md-ripon-mia1">LinkedIn</a>.
 </p>
