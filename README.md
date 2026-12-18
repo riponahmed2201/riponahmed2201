@@ -12,7 +12,7 @@
 
 I build and run production backend systems with **NestJS/TypeScript** and **Laravel/PHP**, and also build APIs with **Python/FastAPI**. Over 6+ years I have worked on ticketing, POS, ERP, HRM and e-commerce platforms.
 
-- 🏢 **Senior Software Engineer (Team Lead)** at **Divergent Technologies Limited**, leading a team of 5 engineers
+- 🏢 **Senior Software Engineer (Team Lead)** at **Divergent Technologies Limited**, leading an engineering team
 - 🧾 Recent work: restaurant and retail POS, a multi-role customer portal for Bangladesh Computer Council, and audiobook and online-course platforms
 - 💳 I like the hard parts of payments: **bKash, SSLCommerz and telecom operator billing**, idempotency keys, reconciliation and row-level locking
 - 🔁 Earlier: migrated the **BDTickets** platform from legacy PHP/Zend and Java to NestJS and Laravel
