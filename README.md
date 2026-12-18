@@ -16,10 +16,9 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h2>6+</h2><sub>years in production engineering</sub></td>
-    <td align="center" width="25%"><h2>20+</h2><sub>production systems delivered</sub></td>
-    <td align="center" width="25%"><h2>400k+</h2><sub>users served by APIs I built</sub></td>
-    <td align="center" width="25%"><h2>9</h2><sub>products led at Divergent</sub></td>
+    <td align="center" width="33%"><h2>6+</h2><sub>years in production engineering</sub></td>
+    <td align="center" width="33%"><h2>20+</h2><sub>production systems delivered</sub></td>
+    <td align="center" width="33%"><h2>400k+</h2><sub>users served by APIs I built</sub></td>
   </tr>
 </table>
 
