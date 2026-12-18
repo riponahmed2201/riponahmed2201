@@ -33,7 +33,7 @@ I lead an engineering team at **Divergent Technologies**, owning architecture, r
 - **Correctness before speed where money moves.** Idempotency keys, reconciliation and row-level locks, so a retried payment or a double click never charges twice or sells stock that isn't there.
 - **Migrate without breaking anyone.** Read the legacy code until the business rules are clear, keep data and clients backward-compatible, then move one piece at a time.
 - **Review is a standard, not a mood.** Clear rules for changes that touch payments, access control and data integrity, enforced in CI.
-- **AI agents with guardrails.** I direct Claude Code and Cursor on production work, with project context files, guard hooks, CI gates and human review before anything merges.
+- **AI agents with guardrails.** I direct Claude Code, Codex and Cursor on production work, with project context files, guard hooks, CI gates and human review before anything merges.
 
 ---
 
@@ -123,7 +123,7 @@ I lead an engineering team at **Divergent Technologies**, owning architecture, r
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,githubactions,nginx,linux,tailwind,git&perline=10" />
 </p>
 
-<p align="center"><sub>AI tools: Claude Code · Cursor &nbsp;|&nbsp; Currently learning: LangChain.js, Vercel AI SDK, RAG (pgvector)</sub></p>
+<p align="center"><sub>AI tools: Claude Code · Codex · Cursor &nbsp;|&nbsp; Currently learning: LangChain.js, Vercel AI SDK, RAG (pgvector)</sub></p>
 
 ---
 
