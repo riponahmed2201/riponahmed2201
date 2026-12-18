@@ -2,7 +2,7 @@
 
 # Md. Ripon Mia
 
-**Senior Software Engineer · Team Lead · Backend Systems**
+**Senior Software Engineer · Team Lead · Full Stack**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=58A6FF&center=true&vCenter=true&width=720&lines=I+build+backend+systems+that+move+money+and+stock+correctly.;NestJS+%C2%B7+Laravel+%C2%B7+PostgreSQL+%C2%B7+Payments+%C2%B7+AI-assisted+engineering" alt="Typing intro" />
 
