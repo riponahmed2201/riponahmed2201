@@ -36,22 +36,63 @@ I build and run production backend systems with **NestJS/TypeScript** and **Lara
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🧾 POS, ERP & HRM</b><br/>
-      Multi-branch POS with FIFO inventory, procurement, accounting, kitchen display and Bangladesh VAT (Mushak 6.3). ERP, SCM and HR/payroll systems for enterprise and government clients.
+      <b>🧾 POS & Retail</b><br/>
+      <sub>NestJS · React · PostgreSQL · Redis</sub>
+      <ul>
+        <li><b>Restaurant POS</b>: multi-branch ordering, billing, kitchen display, inventory, loyalty and Bangladesh VAT (Mushak 6.3)</li>
+        <li><b>Clothing POS</b>: FIFO inventory, procurement, accounting, courier delivery and online storefront</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <b>💳 Payments & billing</b><br/>
-      bKash, SSLCommerz and telecom operator billing with OTP. Idempotency keys, reconciliation and row-level locking so money and stock stay correct.
+      <b>💳 Payments & Billing</b><br/>
+      <sub>bKash · SSLCommerz · Operator billing</sub>
+      <ul>
+        <li><b>Kabbik Voice Academy</b>: bKash payments with idempotency keys and reconciliation</li>
+        <li><b>Kabbik Audiobook</b>: telecom operator billing with OTP and promo codes</li>
+        <li><b>BCC Portal</b>: SSLCommerz payments and monthly invoicing</li>
+        <li><b>BDTickets</b>: payment gateway integration and accounting</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>🏛️ Multi-role portals</b><br/>
-      Admin, agent, vendor and customer panels with role-based access, SLA-based ticketing, subscriptions, invoicing and network monitoring (Zabbix).
+      <b>🏭 ERP, SCM & HRM</b><br/>
+      <sub>Laravel · NestJS · PostgreSQL · MySQL</sub>
+      <ul>
+        <li><b>BRACNet ERP</b>: CRM, SCM, HRM, finance, inventory and billing</li>
+        <li><b>LafargeHolcim Transport ERP</b>: fleet, vendor and logistics</li>
+        <li><b>HR Connect</b>: attendance, leave, payroll and documents</li>
+        <li><b>Ministry of Power HRMS</b> and <b>Action Against Hunger PFMS</b></li>
+        <li><b>Sanofi</b> calibration and inventory</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <b>🔁 Legacy modernization</b><br/>
-      Reverse-engineering undocumented systems and moving them to modular NestJS and Laravel services, without breaking data or existing clients.
+      <b>🏛️ Government & Multi-Role Portals</b><br/>
+      <sub>NestJS · Next.js · Flutter · Bull</sub>
+      <ul>
+        <li><b>Bangladesh Computer Council Portal</b>: Admin, Agent, Vendor and Customer panels with SLA ticketing and Zabbix network monitoring</li>
+        <li><b>Teletalk Alljobs</b>: national job portal for government and private listings</li>
+        <li><b>Facility Management System</b>: web admin and Flutter app</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🔁 Legacy Modernization</b><br/>
+      <sub>Reverse engineering · Microservices</sub>
+      <ul>
+        <li><b>BDTickets</b>: migrated a ticketing platform (inventory, booking engine, agent and counter panel, call center) from PHP/Zend and Java to NestJS and Laravel</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <b>🛒 Content, Commerce & Communities</b><br/>
+      <sub>Next.js · Laravel · Inertia.js</sub>
+      <ul>
+        <li><b>Bhoot.com.bd</b>: high-traffic content platform</li>
+        <li><b>Kabbik Audiobook Web</b>: storefront and checkout</li>
+        <li><b>INTAKE97</b>: alumni platform with member portal and event ticketing</li>
+        <li><b>Nestify BD</b>, <b>DGarma</b>, <b>Bazar365</b> and <b>Refine Diamond</b> marketplaces</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -102,21 +143,6 @@ I build and run production backend systems with **NestJS/TypeScript** and **Lara
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
 </p>
-
----
-
-### 📌 Open-source projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [Flight Booking System](https://github.com/riponahmed2201/Flight-Booking-System-MVP) | Flight booking backend with JWT auth and Swagger docs | NestJS, PostgreSQL |
-| [AdonisJS RBAC Inventory API](https://github.com/riponahmed2201/adonisjs-rbac-inventory-api) | Inventory API with role-based access and AI product summaries | AdonisJS, TypeScript |
-| [FastAPI Task Manager](https://github.com/riponahmed2201/FastAPI-Task-Manager-API) | Task management API with JWT auth | Python, FastAPI |
-| [Dev Guides Hub](https://github.com/riponahmed2201/dev-guides) | Technical guides for Bengali-speaking developers | VitePress |
-| [Interview Q&A (Bangla)](https://github.com/riponahmed2201/interview-qa-bangla) | Tech interview questions and answers in Bangla | Markdown |
-| [Hostinger VPS A to Z](https://github.com/riponahmed2201/Hostinger-VPS-A-to-Z-Complete-Guide) | Deploying NestJS, Laravel and React on a VPS, in Bangla | Linux, Nginx |
-
-Most of my professional work is in private company repositories.
 
 ---
 
